@@ -8,8 +8,12 @@
 
 *ACS336 Rapid Control Prototyping (2022) · BEng Mechatronic and Robotic Engineering · The University of Sheffield · by **Lau Ling Kei***
 
-<img src="figures/Task_8_elevation_and_travel_graph.jpg" alt="Elevation and travel response" width="760" />
-<br/><sub>Closed-loop elevation and travel tracking on the helicopter</sub>
+<table>
+<tr>
+<td width="55%"><img src="figures/helicopter-rig.jpg" alt="3-DOF helicopter rig" /><br/><sub>The rig: (1) pitch beam with twin fans and counterweight arm, (2) elevation/travel axes, (3) NI myDAQ, (4) LabVIEW (photo: ACS336 lab handout, University of Sheffield)</sub></td>
+<td width="45%"><img src="figures/Task_8_elevation_and_travel_graph.jpg" alt="Elevation and travel response" /><br/><sub>My closed-loop elevation and travel tracking</sub></td>
+</tr>
+</table>
 
 </div>
 
